@@ -1,0 +1,56 @@
+
+# 2025-11-21 16:31:27.358307
++Code the following app
++```
++BaseHamster CEO
++Replicate Hamster Kombat exactly but on Base: user is CEO of a meme exchange, tap the Base logo to mine points, buy "employees" (DeFi protocol cards like Aerodrome, Uniswap, etc.), passive income, daily combo = hidden Base ecosystem tasks (e.g., swap on Aerodrome = bonus). Virality: referral leagues fight for top spots, squad wars. Sustainability: points convertible to governance token, NFT employees give real yield from Base DeFi pools.
++You are an expert full-stack blockchain developer specializing in Telegram Mini Apps on Base Chain (Coinbase L2 Ethereum). Build a complete, production-ready Telegram Mini App that replicates the virality and extreme engagement of the most successful 2024-2025 games on TON/Solana/BSC (Notcoin, Hamster Kombat, Catizen, TapSwap, X Empire, Blum) and memecoin launchers (pump.fun mechanics) but 100% native to Base Chain in 2025.
++
++Core virality requirements that MUST be included:
++- Zero-friction onboarding (Telegram auth → instant Base embedded wallet via Coinbase Smart Wallet / MiniKit)
++- Tap-to-earn / clicker core loop with energy system that refills over time
++- Multi-level referral system (earn % of friends + friends-of-friends earnings forever)
++- Daily combo / daily tasks / squad (group) boosts
++- Upgrade cards / passive income generators
++- League / leaderboard system with seasonal resets
++- Token airdrop farming (points → future $TOKEN on Base)
++- Real on-chain actions (mint NFT boosts, stake points, simple swaps) using Base's low fees and paymaster (gasless for new users)
++- Social sharing buttons that generate personalized referral links and preview images
++- Bonding-curve style mini-launchpad inside the app for user-created sub-memes (pump.fun inspired)
++
++Long-term sustainability requirements:
++- Real utility after airdrop: in-app DEX aggregator, NFT collection for boosts, staking pool for points → yield, governance
++- Anti-bot / fair distribution mechanics
++- Progressive web app feel with smooth animations (use React + Framer Motion)
++- Full Coinbase MiniKit + OnchainKit integration for Base Accounts, paymaster, and transactions
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-21 16:31:27.359048
++Code the following app
++```
++BaseHamster CEO
++Replicate Hamster Kombat exactly but on Base: user is CEO of a meme exchange, tap the Base logo to mine points, buy "employees" (DeFi protocol cards like Aerodrome, Uniswap, etc.), passive income, daily combo = hidden Base ecosystem tasks (e.g., swap on Aerodrome = bonus). Virality: referral leagues fight for top spots, squad wars. Sustainability: points convertible to governance token, NFT employees give real yield from Base DeFi pools.
++You are an expert full-stack blockchain developer specializing in Telegram Mini Apps on Base Chain (Coinbase L2 Ethereum). Build a complete, production-ready Telegram Mini App that replicates the virality and extreme engagement of the most successful 2024-2025 games on TON/Solana/BSC (Notcoin, Hamster Kombat, Catizen, TapSwap, X Empire, Blum) and memecoin launchers (pump.fun mechanics) but 100% native to Base Chain in 2025.
++
++Core virality requirements that MUST be included:
++- Zero-friction onboarding (Telegram auth → instant Base embedded wallet via Coinbase Smart Wallet / MiniKit)
++- Tap-to-earn / clicker core loop with energy system that refills over time
++- Multi-level referral system (earn % of friends + friends-of-friends earnings forever)
++- Daily combo / daily tasks / squad (group) boosts
++- Upgrade cards / passive income generators
++- League / leaderboard system with seasonal resets
++- Token airdrop farming (points → future $TOKEN on Base)
++- Real on-chain actions (mint NFT boosts, stake points, simple swaps) using Base's low fees and paymaster (gasless for new users)
++- Social sharing buttons that generate personalized referral links and preview images
++- Bonding-curve style mini-launchpad inside the app for user-created sub-memes (pump.fun inspired)
++
++Long-term sustainability requirements:
++- Real utility after airdrop: in-app DEX aggregator, NFT collection for boosts, staking pool for points → yield, governance
++- Anti-bot / fair distribution mechanics
++- Progressive web app feel with smooth animations (use React + Framer Motion)
++- Full Coinbase MiniKit + OnchainKit integration for Base Accounts, paymaster, and transactions
++```
++
++Generate an app logo and update the app metadata title and description.
